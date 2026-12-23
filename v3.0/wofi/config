@@ -1,0 +1,6 @@
+mode=drun
+prompt=Run...
+insensitive=true
+hide_scroll=true
+width=20%
+height=30%

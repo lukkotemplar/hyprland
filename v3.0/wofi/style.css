@@ -1,0 +1,27 @@
+window, #input {
+	background-color: #000000;
+	color: #ffffff;
+	font-size: 17;
+	font-family: "JetBrains Mono Nerd Font";
+	border: 1px solid #ffffff;
+}
+#input {
+	border-bottom: none;
+	border-radius: 0px;
+}
+#entry:selected {
+	background-color: transparent;
+	color: #ffffff;
+	font-size: 20;
+}
+#entry {
+	background-color: transparent;
+	color: #aaaaaa;
+	font-size: 17;
+	outline: none;
+}
+#input:focus {
+	outline: none;
+	box-shadow: none;
+	border-bottom: none;
+}
